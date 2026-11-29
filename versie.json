@@ -1,9 +1,9 @@
 {
-  "versie": "1.10",
+  "versie": "1.13",
   "datum": "2026-11-29",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.10.zip",
-  "nieuw": "Klik op de vakjes bovenaan het overzicht om te zien welke betalingen erachter zitten. Bij Transacties kun je nu ook filteren op soort.",
-  "nieuw_en": "Click the boxes at the top of the overview to see the payments behind them. In Transactions you can now also filter by type.",
-  "nieuw_fr": "Clique sur les cases en haut de l'aperçu pour voir les paiements correspondants. Dans Opérations, tu peux maintenant aussi filtrer par type.",
-  "nieuw_de": "Klicke auf die Kästchen oben in der Übersicht, um die Zahlungen dahinter zu sehen. Bei Umsätzen kannst du jetzt auch nach Art filtern."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.13.zip",
+  "nieuw": "Bijwerken met één klik, je transacties blijven nu standaard bewaard, en je kunt een back-up ook terugzetten vanuit 'Bankbestand bijwerken' en het startscherm.",
+  "nieuw_en": "One-click updating, your transactions are now kept by default, and you can restore a backup from 'Update bank file' and the start screen too.",
+  "nieuw_fr": "Mise à jour en un clic, tes opérations sont désormais conservées par défaut, et tu peux restaurer une sauvegarde aussi depuis « Mettre à jour le fichier bancaire » et l'écran d'accueil.",
+  "nieuw_de": "Aktualisieren mit einem Klick, deine Umsätze bleiben jetzt standardmäßig gespeichert, und du kannst ein Back-up auch über „Bankdatei aktualisieren“ und den Startbildschirm wiederherstellen."
 }
