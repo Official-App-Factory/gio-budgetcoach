@@ -1,9 +1,9 @@
 {
-  "versie": "1.9",
+  "versie": "1.10",
   "datum": "2026-11-29",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.9.zip",
-  "nieuw": "AI-hulp heeft nu een duidelijke aan/uit-knop met uitleg vooraf. Je ziet altijd of AI-hulp in- of uitgeschakeld is.",
-  "nieuw_en": "AI help now has a clear on/off button with an explanation beforehand. You can always see whether AI help is on or off.",
-  "nieuw_fr": "L'aide IA a désormais un bouton marche/arrêt clair avec une explication préalable. Tu vois toujours si l'aide IA est activée ou désactivée.",
-  "nieuw_de": "Die KI-Hilfe hat jetzt einen klaren Ein/Aus-Knopf mit Erklärung vorab. Du siehst immer, ob die KI-Hilfe ein- oder ausgeschaltet ist."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.10.zip",
+  "nieuw": "Klik op de vakjes bovenaan het overzicht om te zien welke betalingen erachter zitten. Bij Transacties kun je nu ook filteren op soort.",
+  "nieuw_en": "Click the boxes at the top of the overview to see the payments behind them. In Transactions you can now also filter by type.",
+  "nieuw_fr": "Clique sur les cases en haut de l'aperçu pour voir les paiements correspondants. Dans Opérations, tu peux maintenant aussi filtrer par type.",
+  "nieuw_de": "Klicke auf die Kästchen oben in der Übersicht, um die Zahlungen dahinter zu sehen. Bei Umsätzen kannst du jetzt auch nach Art filtern."
 }
