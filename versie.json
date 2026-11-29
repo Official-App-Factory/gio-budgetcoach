@@ -1,9 +1,9 @@
 {
-  "versie": "1.1",
+  "versie": "1.4",
   "datum": "2026-11-29",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.1.zip",
-  "nieuw": "Eerste officiële versie, nu in het Nederlands, Engels, Frans en Duits.",
-  "nieuw_en": "First official version, now in Dutch, English, French and German.",
-  "nieuw_fr": "Première version officielle, désormais en néerlandais, anglais, français et allemand.",
-  "nieuw_de": "Erste offizielle Version, jetzt auf Niederländisch, Englisch, Französisch und Deutsch."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.4.zip",
+  "nieuw": "Nieuw: Leesgemak. Kies zelf tekstgrootte, lettertype en licht of donker. De tekst is iets groter en Gio The Budgetcoach herkent de munt van je land ook als die niet in het bankbestand staat.",
+  "nieuw_en": "New: Reading comfort. Choose your own text size, font and light or dark. Text is slightly larger, and Gio The Budgetcoach recognises your country's currency even when it isn't in the bank file.",
+  "nieuw_fr": "Nouveau : Confort de lecture. Choisis la taille du texte, la police et le mode clair ou sombre. Le texte est un peu plus grand et Gio The Budgetcoach reconnaît la devise de ton pays même si elle n'est pas dans le fichier bancaire.",
+  "nieuw_de": "Neu: Lesekomfort. Wähle selbst Schriftgröße, Schriftart und hell oder dunkel. Der Text ist etwas größer, und Gio The Budgetcoach erkennt die Währung deines Landes auch, wenn sie nicht in der Bankdatei steht."
 }
