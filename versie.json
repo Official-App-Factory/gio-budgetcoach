@@ -1,9 +1,9 @@
 {
-  "versie": "1.4",
+  "versie": "1.6",
   "datum": "2026-11-29",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.4.zip",
-  "nieuw": "Nieuw: Leesgemak. Kies zelf tekstgrootte, lettertype en licht of donker. De tekst is iets groter en Gio The Budgetcoach herkent de munt van je land ook als die niet in het bankbestand staat.",
-  "nieuw_en": "New: Reading comfort. Choose your own text size, font and light or dark. Text is slightly larger, and Gio The Budgetcoach recognises your country's currency even when it isn't in the bank file.",
-  "nieuw_fr": "Nouveau : Confort de lecture. Choisis la taille du texte, la police et le mode clair ou sombre. Le texte est un peu plus grand et Gio The Budgetcoach reconnaît la devise de ton pays même si elle n'est pas dans le fichier bancaire.",
-  "nieuw_de": "Neu: Lesekomfort. Wähle selbst Schriftgröße, Schriftart und hell oder dunkel. Der Text ist etwas größer, und Gio The Budgetcoach erkennt die Währung deines Landes auch, wenn sie nicht in der Bankdatei steht."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.6.zip",
+  "nieuw": "Gio The Budgetcoach opent nu met één klik en is te installeren als app op pc en telefoon. Nieuw: back-up maken en terugzetten, met een geheugensteuntje.",
+  "nieuw_en": "Gio The Budgetcoach now opens with one click and can be installed as an app on PC and phone. New: make and restore backups, with a reminder.",
+  "nieuw_fr": "Gio The Budgetcoach s'ouvre désormais en un clic et s'installe comme une appli sur PC et téléphone. Nouveau : sauvegarde et restauration, avec un rappel.",
+  "nieuw_de": "Gio The Budgetcoach öffnet jetzt mit einem Klick und lässt sich als App auf PC und Handy installieren. Neu: Back-up erstellen und wiederherstellen, mit Erinnerung."
 }
