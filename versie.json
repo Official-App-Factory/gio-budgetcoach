@@ -1,9 +1,9 @@
 {
-  "versie": "1.15",
+  "versie": "1.16",
   "datum": "2026-11-29",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.15.zip",
-  "nieuw": "Vrij te besteden rekent nu alleen met harde cijfers: je saldo, wat er deze maand echt binnenkwam en uitging, en wat er nog af moet. Geld dat misschien nog komt, telt niet mee.",
-  "nieuw_en": "Free to spend now uses hard figures only: your balance, what really came in and went out this month, and what still has to go out. Money that might still come in is not counted.",
-  "nieuw_fr": "Le disponible utilise désormais uniquement des chiffres réels : ton solde, ce qui est vraiment entré et sorti ce mois-ci, et ce qui doit encore sortir. L'argent qui pourrait encore arriver n'est pas compté.",
-  "nieuw_de": "Frei verfügbar rechnet jetzt nur mit harten Zahlen: dein Kontostand, was diesen Monat wirklich herein- und hinausging und was noch abgeht. Geld, das vielleicht noch kommt, zählt nicht mit."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.16.zip",
+  "nieuw": "Overzichtelijker: klik op 'Teruggeboekt, nog te betalen' of 'Vaste lasten die deze maand nog komen' om de betalingen erachter te zien.",
+  "nieuw_en": "Tidier: click 'Returned, still to pay' or 'Fixed costs still to come this month' to see the payments behind them.",
+  "nieuw_fr": "Plus clair : clique sur « Rejeté, encore à payer » ou « Charges fixes encore à venir ce mois-ci » pour voir les paiements concernés.",
+  "nieuw_de": "Übersichtlicher: Klicke auf „Rückgebucht, noch zu zahlen“ oder „Fixkosten, die diesen Monat noch kommen“, um die Zahlungen dahinter zu sehen."
 }
