@@ -1,9 +1,9 @@
 {
-  "versie": "1.6",
+  "versie": "1.8",
   "datum": "2026-11-29",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.6.zip",
-  "nieuw": "Gio The Budgetcoach opent nu met één klik en is te installeren als app op pc en telefoon. Nieuw: back-up maken en terugzetten, met een geheugensteuntje.",
-  "nieuw_en": "Gio The Budgetcoach now opens with one click and can be installed as an app on PC and phone. New: make and restore backups, with a reminder.",
-  "nieuw_fr": "Gio The Budgetcoach s'ouvre désormais en un clic et s'installe comme une appli sur PC et téléphone. Nouveau : sauvegarde et restauration, avec un rappel.",
-  "nieuw_de": "Gio The Budgetcoach öffnet jetzt mit einem Klick und lässt sich als App auf PC und Handy installieren. Neu: Back-up erstellen und wiederherstellen, mit Erinnerung."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.8.zip",
+  "nieuw": "Teruggeboekte betalingen die nog betaald moeten worden, gaan nu van je vrije budget af. Klik op een coach-signaal om de betalingen erachter te zien.",
+  "nieuw_en": "Returned payments that still have to be paid are now deducted from your free budget. Click a coach signal to see the payments behind it.",
+  "nieuw_fr": "Les paiements rejetés encore à régler sont désormais déduits de ton budget libre. Clique sur un signal du coach pour voir les paiements concernés.",
+  "nieuw_de": "Rückbuchungen, die noch bezahlt werden müssen, werden jetzt von deinem freien Budget abgezogen. Klicke auf ein Coach-Signal, um die Zahlungen dahinter zu sehen."
 }
