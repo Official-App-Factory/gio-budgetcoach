@@ -1,9 +1,9 @@
 {
-  "versie": "1.13",
+  "versie": "1.15",
   "datum": "2026-11-29",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.13.zip",
-  "nieuw": "Bijwerken met één klik, je transacties blijven nu standaard bewaard, en je kunt een back-up ook terugzetten vanuit 'Bankbestand bijwerken' en het startscherm.",
-  "nieuw_en": "One-click updating, your transactions are now kept by default, and you can restore a backup from 'Update bank file' and the start screen too.",
-  "nieuw_fr": "Mise à jour en un clic, tes opérations sont désormais conservées par défaut, et tu peux restaurer une sauvegarde aussi depuis « Mettre à jour le fichier bancaire » et l'écran d'accueil.",
-  "nieuw_de": "Aktualisieren mit einem Klick, deine Umsätze bleiben jetzt standardmäßig gespeichert, und du kannst ein Back-up auch über „Bankdatei aktualisieren“ und den Startbildschirm wiederherstellen."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.15.zip",
+  "nieuw": "Vrij te besteden rekent nu alleen met harde cijfers: je saldo, wat er deze maand echt binnenkwam en uitging, en wat er nog af moet. Geld dat misschien nog komt, telt niet mee.",
+  "nieuw_en": "Free to spend now uses hard figures only: your balance, what really came in and went out this month, and what still has to go out. Money that might still come in is not counted.",
+  "nieuw_fr": "Le disponible utilise désormais uniquement des chiffres réels : ton solde, ce qui est vraiment entré et sorti ce mois-ci, et ce qui doit encore sortir. L'argent qui pourrait encore arriver n'est pas compté.",
+  "nieuw_de": "Frei verfügbar rechnet jetzt nur mit harten Zahlen: dein Kontostand, was diesen Monat wirklich herein- und hinausging und was noch abgeht. Geld, das vielleicht noch kommt, zählt nicht mit."
 }
