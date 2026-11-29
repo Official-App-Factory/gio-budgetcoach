@@ -1,9 +1,9 @@
 {
-  "versie": "1.8",
+  "versie": "1.9",
   "datum": "2026-11-29",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.8.zip",
-  "nieuw": "Teruggeboekte betalingen die nog betaald moeten worden, gaan nu van je vrije budget af. Klik op een coach-signaal om de betalingen erachter te zien.",
-  "nieuw_en": "Returned payments that still have to be paid are now deducted from your free budget. Click a coach signal to see the payments behind it.",
-  "nieuw_fr": "Les paiements rejetés encore à régler sont désormais déduits de ton budget libre. Clique sur un signal du coach pour voir les paiements concernés.",
-  "nieuw_de": "Rückbuchungen, die noch bezahlt werden müssen, werden jetzt von deinem freien Budget abgezogen. Klicke auf ein Coach-Signal, um die Zahlungen dahinter zu sehen."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.9.zip",
+  "nieuw": "AI-hulp heeft nu een duidelijke aan/uit-knop met uitleg vooraf. Je ziet altijd of AI-hulp in- of uitgeschakeld is.",
+  "nieuw_en": "AI help now has a clear on/off button with an explanation beforehand. You can always see whether AI help is on or off.",
+  "nieuw_fr": "L'aide IA a désormais un bouton marche/arrêt clair avec une explication préalable. Tu vois toujours si l'aide IA est activée ou désactivée.",
+  "nieuw_de": "Die KI-Hilfe hat jetzt einen klaren Ein/Aus-Knopf mit Erklärung vorab. Du siehst immer, ob die KI-Hilfe ein- oder ausgeschaltet ist."
 }
