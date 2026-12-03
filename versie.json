@@ -1,9 +1,9 @@
 {
-  "versie": "1.16",
-  "datum": "2026-11-29",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.16.zip",
-  "nieuw": "Overzichtelijker: klik op 'Teruggeboekt, nog te betalen' of 'Vaste lasten die deze maand nog komen' om de betalingen erachter te zien.",
-  "nieuw_en": "Tidier: click 'Returned, still to pay' or 'Fixed costs still to come this month' to see the payments behind them.",
-  "nieuw_fr": "Plus clair : clique sur « Rejeté, encore à payer » ou « Charges fixes encore à venir ce mois-ci » pour voir les paiements concernés.",
-  "nieuw_de": "Übersichtlicher: Klicke auf „Rückgebucht, noch zu zahlen“ oder „Fixkosten, die diesen Monat noch kommen“, um die Zahlungen dahinter zu sehen."
+  "versie": "1.17",
+  "datum": "2026-12-03",
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.17.zip",
+  "nieuw": "Nieuw: tabblad Schulden. Vul je schulden in en zie wanneer je schuldenvrij bent, welke schuld je best eerst aflost en hoeveel % naar wie gaat.",
+  "nieuw_en": "New: Debts tab. Enter your debts and see when you will be debt-free, which debt to pay off first and what % goes where.",
+  "nieuw_fr": "Nouveau : onglet Dettes. Saisis tes dettes et vois quand tu seras sans dettes, quelle dette rembourser en premier et quel % va à qui.",
+  "nieuw_de": "Neu: Reiter Schulden. Trage deine Schulden ein und sieh, wann du schuldenfrei bist, welche Schuld du zuerst tilgst und wie viel % wohin geht."
 }
