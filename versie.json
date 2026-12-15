@@ -1,9 +1,9 @@
 {
-  "versie": "1.20",
+  "versie": "1.22",
   "datum": "2026-12-15",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.20.zip",
-  "nieuw": "Nieuw: de grafiek 'Verloop per periode' blijft leesbaar als je meerdere jaren inleest, en onvolledige maanden zijn gemarkeerd.",
-  "nieuw_en": "New: the 'Trend per period' chart stays readable when you load several years, and incomplete months are marked.",
-  "nieuw_fr": "Nouveau : le graphique « Évolution par période » reste lisible quand tu charges plusieurs années, et les mois incomplets sont signalés.",
-  "nieuw_de": "Neu: das Diagramm „Verlauf pro Zeitraum“ bleibt lesbar, wenn du mehrere Jahre einliest, und unvollständige Monate sind markiert."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.22.zip",
+  "nieuw": "Nieuw: een grote knop 'Bijwerken' bovenaan, en als je iets aanpast zie je onderaan een knop 'Opslaan en bijwerken' en een groen vinkje als het bewaard is.",
+  "nieuw_en": "New: a big 'Update' button at the top, and when you change something you see a 'Save and update' button at the bottom and a green tick once it is saved.",
+  "nieuw_fr": "Nouveau : un grand bouton « Mettre à jour » en haut, et quand tu modifies quelque chose, un bouton « Enregistrer et mettre à jour » en bas et une coche verte une fois enregistré.",
+  "nieuw_de": "Neu: ein großer Knopf „Aktualisieren“ oben, und wenn du etwas änderst, siehst du unten einen Knopf „Speichern und aktualisieren“ und einen grünen Haken, sobald es gespeichert ist."
 }
