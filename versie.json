@@ -1,9 +1,9 @@
 {
-  "versie": "1.22",
+  "versie": "1.24",
   "datum": "2026-12-15",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.22.zip",
-  "nieuw": "Nieuw: een grote knop 'Bijwerken' bovenaan, en als je iets aanpast zie je onderaan een knop 'Opslaan en bijwerken' en een groen vinkje als het bewaard is.",
-  "nieuw_en": "New: a big 'Update' button at the top, and when you change something you see a 'Save and update' button at the bottom and a green tick once it is saved.",
-  "nieuw_fr": "Nouveau : un grand bouton « Mettre à jour » en haut, et quand tu modifies quelque chose, un bouton « Enregistrer et mettre à jour » en bas et une coche verte une fois enregistré.",
-  "nieuw_de": "Neu: ein großer Knopf „Aktualisieren“ oben, und wenn du etwas änderst, siehst du unten einen Knopf „Speichern und aktualisieren“ und einen grünen Haken, sobald es gespeichert ist."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.24.zip",
+  "nieuw": "Nieuw: een hypotheek of woonkrediet (ook bij Belgische banken) komt nu bij Wonen en niet meer bij leningen. Is een lening afbetaald? Klik bij je vaste lasten op 'Betaal ik niet meer'.",
+  "nieuw_en": "New: a mortgage or home loan (also at Belgian banks) now goes under Housing instead of loans. Loan paid off? Click 'No longer paying' at your fixed costs.",
+  "nieuw_fr": "Nouveau : un prêt hypothécaire (aussi auprès des banques belges) va maintenant dans Logement et plus dans les prêts. Un prêt est remboursé ? Clique sur « Je ne paie plus » dans tes charges fixes.",
+  "nieuw_de": "Neu: Eine Hypothek oder ein Baukredit (auch bei belgischen Banken) steht jetzt unter Wohnen statt unter Krediten. Kredit abbezahlt? Klicke bei den Fixkosten auf „Zahle ich nicht mehr“."
 }
