@@ -1,9 +1,9 @@
 {
-  "versie": "1.24",
+  "versie": "1.28",
   "datum": "2026-12-15",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.24.zip",
-  "nieuw": "Nieuw: een hypotheek of woonkrediet (ook bij Belgische banken) komt nu bij Wonen en niet meer bij leningen. Is een lening afbetaald? Klik bij je vaste lasten op 'Betaal ik niet meer'.",
-  "nieuw_en": "New: a mortgage or home loan (also at Belgian banks) now goes under Housing instead of loans. Loan paid off? Click 'No longer paying' at your fixed costs.",
-  "nieuw_fr": "Nouveau : un prêt hypothécaire (aussi auprès des banques belges) va maintenant dans Logement et plus dans les prêts. Un prêt est remboursé ? Clique sur « Je ne paie plus » dans tes charges fixes.",
-  "nieuw_de": "Neu: Eine Hypothek oder ein Baukredit (auch bei belgischen Banken) steht jetzt unter Wohnen statt unter Krediten. Kredit abbezahlt? Klicke bei den Fixkosten auf „Zahle ich nicht mehr“."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.28.zip",
+  "nieuw": "Nieuw: Gio maakt je bedragen tastbaar. Hou je iets over, dan zie je wat je daarmee na een jaar kunt betalen, bijvoorbeeld een maand van je eigen abonnement.",
+  "nieuw_en": "New: Gio makes your amounts tangible. If you have something left, you see what it would pay for after a year, for example a month of your own subscription.",
+  "nieuw_fr": "Nouveau : Gio rend tes montants concrets. S’il te reste quelque chose, tu vois ce que ça permet de payer au bout d’un an, par exemple un mois de ton propre abonnement.",
+  "nieuw_de": "Neu: Gio macht deine Beträge greifbar. Bleibt dir etwas übrig, siehst du, was du damit nach einem Jahr bezahlen kannst, zum Beispiel einen Monat deines eigenen Abos."
 }
