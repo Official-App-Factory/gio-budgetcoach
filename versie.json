@@ -1,9 +1,9 @@
 {
-  "versie": "1.17",
-  "datum": "2026-12-03",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.17.zip",
-  "nieuw": "Nieuw: tabblad Schulden. Vul je schulden in en zie wanneer je schuldenvrij bent, welke schuld je best eerst aflost en hoeveel % naar wie gaat.",
-  "nieuw_en": "New: Debts tab. Enter your debts and see when you will be debt-free, which debt to pay off first and what % goes where.",
-  "nieuw_fr": "Nouveau : onglet Dettes. Saisis tes dettes et vois quand tu seras sans dettes, quelle dette rembourser en premier et quel % va à qui.",
-  "nieuw_de": "Neu: Reiter Schulden. Trage deine Schulden ein und sieh, wann du schuldenfrei bist, welche Schuld du zuerst tilgst und wie viel % wohin geht."
+  "versie": "1.20",
+  "datum": "2026-12-15",
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.20.zip",
+  "nieuw": "Nieuw: de grafiek 'Verloop per periode' blijft leesbaar als je meerdere jaren inleest, en onvolledige maanden zijn gemarkeerd.",
+  "nieuw_en": "New: the 'Trend per period' chart stays readable when you load several years, and incomplete months are marked.",
+  "nieuw_fr": "Nouveau : le graphique « Évolution par période » reste lisible quand tu charges plusieurs années, et les mois incomplets sont signalés.",
+  "nieuw_de": "Neu: das Diagramm „Verlauf pro Zeitraum“ bleibt lesbar, wenn du mehrere Jahre einliest, und unvollständige Monate sind markiert."
 }
