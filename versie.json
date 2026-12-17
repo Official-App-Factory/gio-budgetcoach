@@ -1,9 +1,9 @@
 {
-  "versie": "1.32",
+  "versie": "1.33",
   "datum": "2026-12-15",
-  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.32.zip",
-  "nieuw": "Nieuw: Gio ziet er op je telefoon veel beter uit, ook in donkere modus. De titelbalk is kleiner en alles is goed leesbaar.",
-  "nieuw_en": "New: Gio looks much better on your phone, also in dark mode. The title bar is smaller and everything is easy to read.",
-  "nieuw_fr": "Nouveau : Gio s’affiche beaucoup mieux sur ton téléphone, aussi en mode sombre. La barre de titre est plus petite et tout est bien lisible.",
-  "nieuw_de": "Neu: Gio sieht auf deinem Handy viel besser aus, auch im Dunkelmodus. Die Titelleiste ist kleiner und alles ist gut lesbar."
+  "download": "https://official-app-factory.github.io/gio-budgetcoach/Gio-The-Budgetcoach-1.33.zip",
+  "nieuw": "Nieuw: taal, privé, bijwerken en bestanden zitten nu in het menu ☰. Is er een nieuwe versie, dan krijg je een melding. Je bankbestanden zie je nu met datums in plaats van moeilijke bestandsnamen.",
+  "nieuw_en": "New: language, privacy, update and files are now in the ☰ menu. When there’s a new version you get a message. Your bank files are now shown with dates instead of difficult file names.",
+  "nieuw_fr": "Nouveau : langue, confidentialité, mise à jour et fichiers sont maintenant dans le menu ☰. Quand une nouvelle version sort, tu reçois un message. Tes fichiers bancaires s’affichent avec des dates au lieu de noms compliqués.",
+  "nieuw_de": "Neu: Sprache, Privat, Aktualisieren und Dateien sind jetzt im Menü ☰. Gibt es eine neue Version, bekommst du eine Meldung. Deine Bankdateien werden jetzt mit Datum statt schwierigen Dateinamen gezeigt."
 }
