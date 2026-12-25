@@ -36,8 +36,14 @@ a{color:#fff;font-weight:700}
     setTimeout(ga, 400);
   };
   setTimeout(ga, 2500); // ook als de teller geblokkeerd is
+  var sc = document.createElement('script');
+  sc.async = true; sc.src = 'https://gc.zgo.at/count.js';
+  sc.setAttribute('data-goatcounter', 'https://official-app-factory.goatcounter.com/count');
+  sc.setAttribute('data-goatcounter-settings', '{"no_onload": true}');
+  sc.addEventListener('load', window.gioGeteld); sc.addEventListener('error', window.gioGeteld);
+  document.body.appendChild(sc);
 })();
 </script>
-<script data-goatcounter="https://official-app-factory.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="gioGeteld()" onerror="gioGeteld()"></script>
+
 </body>
 </html>
